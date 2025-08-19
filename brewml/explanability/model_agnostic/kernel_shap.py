@@ -1,5 +1,5 @@
 import shap 
-from .base_shap import BaseShap
+from .agnostic_based_explainer import BaseShap
 
 class ShapKernelExplainer(BaseShap):
     """
